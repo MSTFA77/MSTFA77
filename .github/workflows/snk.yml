@@ -2,8 +2,8 @@ name: Generate Snake Animation
 
 on:
   schedule:
-    - cron: "0 0 * * *"   # يجدد كل يوم الساعة 12 بالليل UTC
-  workflow_dispatch: {}    # يخليك تشغله يدوي من تاب Actions
+    - cron: "0 0 * * *"   
+  workflow_dispatch: {}    
   push:
     branches:
       - main
